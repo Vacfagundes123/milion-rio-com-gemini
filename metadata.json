@@ -1,0 +1,5 @@
+{
+  "name": "Milionário com Gemini",
+  "description": "Um jogo de curiosidades ao estilo 'Quem Quer Ser Milionário', alimentado pela API Gemini para gerar um fornecimento infinito de perguntas. Testa os teus conhecimentos, usa as ajudas e vê se consegues ganhar o grande prémio virtual!",
+  "requestFramePermissions": []
+}
